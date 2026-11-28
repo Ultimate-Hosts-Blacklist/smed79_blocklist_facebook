@@ -1,12 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-www.facebook.se,AVAILABILITY,domains.list,2026-11-26 20:56:12.623438+00:00
-www.facebook.dk,AVAILABILITY,domains.list,2026-11-26 20:56:13.709883+00:00
-www.facebook.com.au,AVAILABILITY,domains.list,2026-11-26 20:56:14.450287+00:00
-www.facebook.pl,AVAILABILITY,domains.list,2026-11-26 20:56:15.418159+00:00
-www.facebook.co,AVAILABILITY,domains.list,2026-11-26 20:56:16.309652+00:00
-www.facebook.com.br,AVAILABILITY,domains.list,2026-11-26 20:56:17.331040+00:00
-scontent-sea1-1.xx.fbcdn.net,AVAILABILITY,domains.list,2026-11-26 20:56:17.650322+00:00
-www.facebook.nl,AVAILABILITY,domains.list,2026-11-26 20:56:18.625641+00:00
 m.facebook.com,AVAILABILITY,domains.list,2026-11-28 19:36:43.549969+00:00
 www.facebookcom.com,AVAILABILITY,domains.list,2026-11-28 19:36:44.349749+00:00
 xx-fbcdn-shv-01-sea1.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:36:44.529327+00:00
@@ -262,3 +254,11 @@ scontent-cdt1-1.xx.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:40:19.76874
 external-frt3-2.xx.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:41:05.006433+00:00
 instagram-p3-shv-01-kut2.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:42:05.333144+00:00
 instagram.fppb1-1.fna.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:43:05.532375+00:00
+www.facebook.se,AVAILABILITY,domains.list,2026-11-28 19:50:33.146640+00:00
+www.facebook.dk,AVAILABILITY,domains.list,2026-11-28 19:50:34.433453+00:00
+www.facebook.com.au,AVAILABILITY,domains.list,2026-11-28 19:50:35.616995+00:00
+www.facebook.pl,AVAILABILITY,domains.list,2026-11-28 19:50:36.555012+00:00
+www.facebook.co,AVAILABILITY,domains.list,2026-11-28 19:50:37.612912+00:00
+www.facebook.com.br,AVAILABILITY,domains.list,2026-11-28 19:50:38.711211+00:00
+scontent-sea1-1.xx.fbcdn.net,AVAILABILITY,domains.list,2026-11-28 19:50:39.022337+00:00
+www.facebook.nl,AVAILABILITY,domains.list,2026-11-28 19:50:39.987199+00:00

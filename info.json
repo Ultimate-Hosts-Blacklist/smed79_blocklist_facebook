@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 1,
-    "end_datetime": "2026-11-27T20:39:27.781101",
-    "end_epoch": 1795811967.781101,
+    "end_datetime": "2026-11-28T19:50:40.095836",
+    "end_epoch": 1795895440.095836,
     "issue_link": "https://github.com/smed79/blacklist/issues/new",
     "link": "https://raw.githubusercontent.com/smed79/blacklist/master/extra/facebook.txt",
     "name": "smed79_blocklist_facebook",
