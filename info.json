@@ -1,19 +1,19 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 1,
     "end_datetime": "2026-12-25T08:27:52.939949",
     "end_epoch": 1798187272.939949,
     "issue_link": "https://github.com/smed79/blacklist/issues/new",
     "link": "https://raw.githubusercontent.com/smed79/blacklist/master/extra/facebook.txt",
     "name": "smed79_blocklist_facebook",
-    "previous_end_datetime": "2026-12-24T11:35:57.497495",
-    "previous_end_epoch": 1798112157.497495,
-    "previous_start_datetime": "2026-12-24T10:59:24.718322",
-    "previous_start_epoch": 1798109964.718322,
+    "previous_end_datetime": "2026-12-25T08:27:52.939949",
+    "previous_end_epoch": 1798187272.939949,
+    "previous_start_datetime": "2026-12-25T07:50:52.951936",
+    "previous_start_epoch": 1798185052.951936,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/smed79/blacklist/master/extra/facebook.txt",
-    "start_datetime": "2026-12-25T07:50:52.951936",
-    "start_epoch": 1798185052.951936
+    "start_datetime": "2026-12-25T17:38:38.976976",
+    "start_epoch": 1798220318.976976
 }
